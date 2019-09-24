@@ -10,7 +10,7 @@ Eulers equation is:
 
 In the context of a DSP, the _j_ is known as the phase rotation operator, multiplying a function by _j_ rotates the phase 90 degrees.
 
-For our purposes, we modify Eulers equation by replacing <img src="http://www.sciweavers.org/tex2img.php?eq=%20%5Ctheta%20&bc=White&fc=Black&im=jpg&fs=12&ff=arev&edit=0" align="center" border="0" alt=" \theta " width="17" height="15" /> with <img src="http://www.sciweavers.org/tex2img.php?eq=%20%5Comega%20t&bc=White&fc=Black&im=jpg&fs=12&ff=arev&edit=0" align="center" border="0" alt=" \omega t" width="26" height="14" />, where <img src="http://www.sciweavers.org/tex2img.php?eq=%20%5Comega%20&bc=White&fc=Black&im=jpg&fs=12&ff=arev&edit=0" align="center" border="0" alt=" \omega " width="18" height="11" /> is the frequency in radians/second and _t_ is the time variable. The result is the following plot:
+For our purposes, we modify Eulers equation by replacing <img src="http://www.sciweavers.org/tex2img.php?eq=%20%5Ctheta%20&bc=White&fc=Black&im=jpg&fs=12&ff=arev&edit=0" align="center" border="0" alt=" \theta " width="17" height="15" /> with <img src="http://www.sciweavers.org/tex2img.php?eq=%20%5Comega%20t&bc=White&fc=Black&im=png&fs=12&ff=arev&edit=0" align="center" border="0" alt=" \omega t" width="26" height="14" />, where <img src="http://www.sciweavers.org/tex2img.php?eq=%20%5Comega%20&bc=White&fc=Black&im=png&fs=12&ff=arev&edit=0" align="center" border="0" alt=" \omega" width="18" height="11" /> is the frequency in radians/second and _t_ is the time variable. The result is the following plot:
 
 ![](https://imgur.com/pPO0Kdj.png)
 
