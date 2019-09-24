@@ -2,17 +2,15 @@ It is a common idiom that sound consists of sine-waves. The issue is that a cosi
 
 Such a function exists and is called the complex sinusoid:
 
-<img src="http://www.sciweavers.org/tex2img.php?eq=e%5E%7Bj%20%5Comega%20t%7D&bc=White&fc=Black&im=jpg&fs=12&ff=arev&edit=0" align="center" border="0" alt="e^{j \omega t}" width="35" height="19" />
+![](https://imgur.com/GAijiVo.png)
 
 Eulers equation is:
 
-<img src="http://www.sciweavers.org/tex2img.php?eq=e%5E%7Bj%20%5Ctheta%7D%20%3D%20%5Ccos%7B%5Ctheta%7D%20%2B%20j%20%5Csin%7B%5Ctheta%7D&bc=White&fc=Black&im=jpg&fs=12&ff=arev&edit=0" align="center" border="0" alt="e^{j \theta} = \cos{\theta} + j \sin{\theta}" width="158" height="24" />
-
-where: <img src="http://www.sciweavers.org/tex2img.php?eq=j%3D%5Csqrt%7B-1%7D&bc=White&fc=Black&im=jpg&fs=12&ff=arev&edit=0" align="center" border="0" alt="j=\sqrt{-1}" width="69" height="26" />
+![](https://imgur.com/QH1lumo.png)
 
 In the context of a DSP, the _j_ is known as the phase rotation operator, multiplying a function by _j_ rotates the phase 90 degrees.
 
-For our purposes, we modify Eulers equation by replacing <img src="http://www.sciweavers.org/tex2img.php?eq=%5Ctheta&bc=White&fc=Black&im=jpg&fs=12&ff=arev&edit=0" align="center" border="0" alt="\theta" width="17" height="15" /> with <img src="http://www.sciweavers.org/tex2img.php?eq=%5Comega%20t&bc=White&fc=Black&im=jpg&fs=12&ff=arev&edit=0" align="center" border="0" alt="\omega t" width="26" height="14" />, where <img src="http://www.sciweavers.org/tex2img.php?eq=%5Comega&bc=White&fc=Black&im=jpg&fs=12&ff=arev&edit=0" align="center" border="0" alt="\omega" width="18" height="11" /> is the frequency in radians/second and _t_ is the time variable. The result is the following plot:
+For our purposes, we modify Eulers equation by replacing <img src="http://www.sciweavers.org/tex2img.php?eq=%20%5Ctheta%20&bc=White&fc=Black&im=jpg&fs=12&ff=arev&edit=0" align="center" border="0" alt=" \theta " width="17" height="15" /> with <img src="http://www.sciweavers.org/tex2img.php?eq=%20%5Comega%20t&bc=White&fc=Black&im=jpg&fs=12&ff=arev&edit=0" align="center" border="0" alt=" \omega t" width="26" height="14" />, where <img src="http://www.sciweavers.org/tex2img.php?eq=%20%5Comega%20&bc=White&fc=Black&im=jpg&fs=12&ff=arev&edit=0" align="center" border="0" alt=" \omega " width="18" height="11" /> is the frequency in radians/second and _t_ is the time variable. The result is the following plot:
 
 ![](https://imgur.com/pPO0Kdj.png)
 
