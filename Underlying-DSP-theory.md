@@ -2,4 +2,4 @@ It is a common idiom that sound consists of sine-waves. The issue is that a cosi
 
 ![f1]
 
-[f1]=http://chart.apis.google.com/chart?cht=tx&chl=e^{j \omega t}
+[f1]=http://chart.apis.google.com/chart?cht=tx&chl=e^{j{\omega}t}
