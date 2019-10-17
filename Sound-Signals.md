@@ -4,7 +4,7 @@ We will use 32 bits signed integer to represent this number by scaling it up.
 Let
 ```
 maxA = maximum positive amplitude of analogue input/output
-maxD = maximum positive amplitude of digital signal
+maxD = maximum positive amplitude of digital signal.
 ```
 
 The most essential operations will be done as follows:
