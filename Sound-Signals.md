@@ -2,8 +2,10 @@ The input signal is a 16 bit signed integer number representing the sound signal
 We will use 32 bits signed integer to represent this number by scaling it up.
 
 Let
+```
 maxA = maximum positive amplitude of analogue input/output
 maxD = maximum positive amplitude of digital signal
+```
 
 The most essential operations will be done as follows:
 
@@ -15,8 +17,8 @@ The most essential operations will be done as follows:
 ## Inside FPGA:
 ### Multiplication of signal with decimal number between 0 and 1:
 1) Find desired precision, ex hundredth, and express the number 0.xx as (xx/100).
-2) Divide data by 100
-3) Multiply 2.) by xx
+2) Divide data by 100.
+3) Multiply 2.) by xx.
 
 ### Multiplication between two signals:
 TODO!! (should this be done, and what is the desired effect?)
@@ -32,7 +34,7 @@ Suggestion:
 3) Do "Multiplication of signal with decimal number between 0 and 1" for n2 and data2.
 4) Add 2.) and 3.) together
 
-### Subtraction if two signals:
+### Subtraction of two signals:
 Same as addition, but with negative sign at the addition.
 
 ### Division of two signals:
