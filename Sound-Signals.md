@@ -42,6 +42,6 @@ Suggestion:
 
 
 ## At DAC:
-1) Devide processed signal by maxD.
+1) Divide processed signal by maxD.
 2) Multiply 1.) with maxA. This should now be a 32bit SInt with 16 zero bits at the left side.
 3) Take the 16 rightmost bits and send them to the DAC.
