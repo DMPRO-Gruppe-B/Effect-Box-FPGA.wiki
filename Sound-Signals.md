@@ -21,8 +21,9 @@ The most essential operations will be done as follows:
 ### Multiplication between two signals:
 TODO!! (should this be done, and what is the desired effect?)
 Suggestion:
-1) Devide data1 by maxA.
-2) Multiply 1.) and data2.
+1) Divide data1 by maxA.
+2) Divide data 2 by maxA
+2) Multiply 1.) and 2.)
 
 ### Addition of two signals:
 1) Make sure you have two decimal numbers, n1 and n2, between 0 and 1, such that n1 +n2 = 1. (This is the mix attribute and 1-mix.)
