@@ -10,7 +10,7 @@ maxD = maximum positive amplitude of digital signal.
 The most essential operations will be done as follows:
 
 ## At ADC:
-1) Represent input number by 32 bit SInt. (Pad with 16 zeros at left side)
+1) Represent input number by 32 bit SInt. (Pad with 16 zeros at right side)
 2) Divide 1.) by maxA.
 3) Multiply 2.) with maxD.
 
@@ -42,6 +42,4 @@ Suggestion:
 
 
 ## At DAC:
-1) Divide processed signal by maxD.
-2) Multiply 1.) with maxA. This should now be a 32bit SInt with 16 zero bits at the left side.
-3) Take the 16 rightmost bits and send them to the DAC.
+1) Take the 16 leftmost bits and send them to the DAC.
