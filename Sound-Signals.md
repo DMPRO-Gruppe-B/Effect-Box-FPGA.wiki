@@ -11,8 +11,6 @@ The most essential operations will be done as follows:
 
 ## At ADC:
 1) Represent input number by 32 bit SInt. (Pad with 16 zeros at right side)
-2) Divide 1.) by maxA.
-3) Multiply 2.) with maxD.
 
 ## Inside FPGA:
 ### Multiplication of signal with decimal number between 0 and 1:
