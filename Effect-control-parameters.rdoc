@@ -1,0 +1,36 @@
+Bypass = 1 bit
+
+Mix = dry/wet ratio [0 - 100 %]
+
+Rate = LFO/frequency generator [0 - 20 Hz] ish
+
+
+Bitcrusher:
+    Bypass
+    Depth reduction
+    Downsampling
+    Mix
+
+Tremolo:
+    Bypass
+    Rate
+    Depth
+    Mix
+
+Flanger:
+    Bypass
+    Rate
+    Depth
+    Mix
+
+Filter (avhengig av type?):
+    Bypass
+    Cutoff/center freq (lowpass, peaking)
+    Gain
+    Q-factor
+
+Delay:
+    Bypass
+    Delay time
+    Feedback
+    Mix
