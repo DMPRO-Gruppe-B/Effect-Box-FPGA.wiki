@@ -45,3 +45,5 @@ Suggestion:
 ## Modules:
 ### Multiplier
 Module that multiplies a sample by a factor between 0 and 1. Takes a dividend and a divisor, in addition to the sample, as arguments. The dividend and divisor represent the factor. The sample is first multiplied by the dividend, and then the result is divided by the divisor. During this calculation we should use extra guard bits to temporarily protect against potential overflow on multiplication.
+
+This module can be used when multiplying with coefficients in a filter, when mixing between two signals (dry/wet), or when scaling a signal with an LFO in a tremolo effect.
