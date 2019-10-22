@@ -41,3 +41,7 @@ Suggestion:
 
 ## At DAC:
 1) Take the 16 leftmost bits and send them to the DAC.
+
+## Modules:
+### Multiplier
+Module that multiplies a sample by a factor between 0 and 1. Takes a dividend and a divisor, in addition to the sample, as arguments. The dividend and divisor represent the factor. The sample is first multiplied by the dividend, and then the result is divided by the divisor. During this calculation we should use extra guard bits to temporarily protect against potential overflow on multiplication.
