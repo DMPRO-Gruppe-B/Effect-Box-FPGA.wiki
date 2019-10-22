@@ -44,6 +44,9 @@ Suggestion:
 
 ## Modules:
 ### Multiplier
-Module that multiplies a sample by a factor between 0 and 1. Takes a dividend and a divisor, in addition to the sample, as arguments. The dividend and divisor represent the factor. The sample is first multiplied by the dividend, and then the result is divided by the divisor. During this calculation we should use extra guard bits to temporarily protect against potential overflow on multiplication.
+Multiplies a sample by a factor between 0 and 1. Takes a numerator and a denominator, in addition to the sample, as inputs. The numerator and denominator represent the factor. The sample is first multiplied by the umerator, and then the result is divided by the denominator. During this calculation we should use extra guard bits to temporarily protect against potential overflow on multiplication.
 
 This module can be used when multiplying with coefficients in a filter, when mixing between two signals (dry/wet), or when scaling a signal with an LFO in a tremolo effect.
+
+### Mixer
+Takes two signals and an 8 bit number that represents the dry/wet mix ratio as inputs, and outputs the mixed signal. The mix ratio might be interpreted as 0 = dry, 255 = wet. The module should calculate the numerator and denominator from the mix ratio, and use a Multiplier on each signal before adding them.
