@@ -1,5 +1,7 @@
 A mapping between pin names of fpga and PACKAGE_PIN, which is used in the constraints file to connect fpga pins to chisel i/o variables.
 
+[Full table](https://www.xilinx.com/support/packagefiles/a7packages/xc7a100tftg256pkg.txt)
+
 | Pin Name                      |PACKAGE_PIN | Description        | 
 |-------------------------------|------------|--------------------|
 | IO_L3P_T0_DQS_PUDC_B_14       | L15        | SYSCLK ADC/DAC     |
