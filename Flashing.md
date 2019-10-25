@@ -8,6 +8,7 @@ Tested with Kubuntu, but Arch etc. is probably the same. Please correct or fill 
     1. [Downloads](https://www.xilinx.com/support/download.html).
     1. Download the web installer for "Vivado Design Suite - HLx Editions - 2019.1  Full Product Installation".
     1. Install to `/opt/Xilinx`.
+    1. Choose the no-cost/webpack option (the first one).
 1. Install the cable drivers:
     1. Go to `/opt/Xilinx/Vivado/2019.1/data/xicom/cable_drivers/lin64/install_script/install_drivers`.
     1. Run `install_drivers` and `setup_pcusb` as root (they seem to do the same thing).
