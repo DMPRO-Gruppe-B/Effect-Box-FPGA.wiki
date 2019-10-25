@@ -21,8 +21,7 @@ Tested with Kubuntu, but Arch etc. is probably the same. Please correct or fill 
 Note: The updated branch for building and uploading to The Effect Box IV is not merged into master yet.
 
 1. Build it: Run `make` inside the repo.
-1. Connect the Xilinx flasher. The light should glow orange when not connected to the board and green when connected to the board.
-    1. If it doesn't light up, idk.
+1. Connect the Xilinx flasher. The light should glow orange when not connected to the board and green when connected to the board. It may not light up until after you've tried to flash it once.
 1. Run `make upload`.
     1. If it complains about an incompatible bitstream, you're probably trying to flash it with the bitfile for the dev kit, or vice versa.
     1. If it can't find the device, try again. Try another USB port.
