@@ -15,6 +15,7 @@ Tested with Kubuntu, but Arch etc. is probably the same. Please correct or fill 
 1. Install yosys.
 1. Install [sbt](https://www.scala-sbt.org/1.x/docs/Installing-sbt-on-Linux.html).
 1. Install [FIRRTL](https://github.com/freechipsproject/firrtl) (requires verilator, yosys and sbt).
+    1. Add `/opt/firrtl/utils/bin` (or where ever you installed it) to PATH.
 
 ## Building and Uploading
 Note: The updated branch for building and uploading to The Effect Box IV is not merged into master yet.
