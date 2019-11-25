@@ -3,8 +3,6 @@
 ## Installation
 Setup of Vivado etc. so that our makefile can build and flash the whole FPGA project. Tested with Kubuntu and Manjaro.
 
-- Debian/Kubuntu: At some point it will complain about missing libtinfo, I can't remember when. Install libtinfo5.
-
 1. Install Vivado:
     1. Register for a Xilinx account.
     1. Go to [Xilinx downloads](https://www.xilinx.com/support/download.html) and download Vivado Design Suite net installer.
@@ -20,6 +18,7 @@ Setup of Vivado etc. so that our makefile can build and flash the whole FPGA pro
 1. Install sbt (package or [manually](https://www.scala-sbt.org/1.x/docs/Installing-sbt-on-Linux.html)).
 1. Install firrtl (package or [manually](https://github.com/freechipsproject/firrtl)) (requires verilator, yosys and sbt).
     1. If manually installed, add `/opt/firrtl/utils/bin` (or wherever you installed it) to PATH.
+1. Install `libtinfo5` (Debian) or `ncurses5-compat-libs` (Arch AUR).
 
 ## Building and Uploading
 
