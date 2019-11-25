@@ -3,7 +3,7 @@
 ## Installation
 Setup of Vivado etc. so that our makefile can build and flash the whole FPGA project. Tested with Kubuntu and Manjaro.
 
-- At some point it will complain about missing libtinfo, I can't remember when. Install libtinfo5 (Debian/Ubuntu).
+- Debian/Kubuntu: At some point it will complain about missing libtinfo, I can't remember when. Install libtinfo5.
 
 1. Install Vivado:
     1. Register for a Xilinx account.
